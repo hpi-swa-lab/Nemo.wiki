@@ -1,5 +1,5 @@
-[[Internal Knowledge Base|Internal-Knowledge-Base]]
-
 [[Research]]
+
+[[Internal Knowledge Base|Internal-Knowledge-Base]]
 
 [[History]]
