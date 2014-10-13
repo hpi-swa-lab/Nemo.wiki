@@ -15,7 +15,7 @@ https://github.com/babelsberg/babelsberg-s
     Problem:
         Stillstand bei "Hardcore checkout ..."
     Lösung:
-        mcz von Marcel installieren
+        mcz von Marcel installieren (OSProcess-mt.66.mcz im Drive)
         dann: OSProcess accessor restartChildWatcherProcess.
 
 ## OmniBrowser
