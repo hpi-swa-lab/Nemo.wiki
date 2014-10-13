@@ -1,1 +1,1 @@
-Internal Knowledge Base
+[[Internal Knowledge Base|internalKnowledgeBase]]
