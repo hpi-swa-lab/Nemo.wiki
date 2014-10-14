@@ -2,6 +2,8 @@
 * Which classes are considered and why these?
 * Create list of all possible input formats including examples
 * Are there constraints (Array boundaries, CamelCase etc.)?
+    * SelectorBrowser Limitations:
+        * Cannot intuitivly search for LineFeed character. No line-break possible
 
 ## Practical usage of MethodFinder
 * Real projects (example: SWA/SWT projects)
