@@ -38,3 +38,43 @@
 - **translation support** 
 - **objects from disk** 
 - **finalization**
+
+## Boolean, True, False, UndefinedObject
+
+- **logical operations**  
+`&` `eqv:` `not` `xor:` `|`
+- **controlling**  
+`and:` `ifFalse:` `ifFalse:ifTrue:` `ifTrue:` `ifTrue:ifFalse:` `or:`
+- **copying** 
+- **testing**  
+`isEmptyOrNil`
+
+## Behavior
+- **initialize-release**
+- **accessing**  
+`compilerClass` `decompilerClass` `evaluatorClass` `format` `methodDict` `parserClass` `sourceCodeTemplate` `subclassDefinerClass`
+- **testing**  
+`instSize` `instSpec` `isBits` `isBytes` `isFixed` `isPointers` `isVariable` `isWeak` `isWords`
+- **copying**
+- **printing**  
+`defaultNameStemForInstances` `printHierarchy`
+- **creating class hierarchy**
+- **creating method dictionary**
+- **instance creation**  
+`basicNew` `basicNew:` `new` `new:`
+- **accessing class hierarchy**  
+`allSubclasses` `allSubclassesWithLevelDo:startingLevel:` `allSuperclasses` `subclasses` `superclass` `withAllSubclasses` `withAllSuperclasses`
+- **accessing method dictionary**  
+`allSelectors` `changeRecordsAt:` `compiledMethodAt:` `compiledMethodAt:ifAbsent:` `firstCommentAt:` `lookupSelector:` `selectors` `selectorsDo:` `selectorsWithArgs:` `
+- **slow but useful ->**  
+`sourceCodeAt:` `sourceCodeAt:ifAbsent:` `sourceMethodAt:` `sourceMethodAt:ifAbsent:`
+- **accessing instances and variables**  
+`allClassVarNames` `allInstVarNames` `allSharedPools` `classVarNames` `instVarNames` `instanceCount` `sharedPools` `someInstance` `subclassInstVarNames`
+- **testing class hierarchy**  
+`inheritsFrom:` `kindOfSubclass`
+- **testing method dictionary**  
+`canUnderstand:` `classThatUnderstands:` `hasMethods` `includesSelector:` `whichClassIncludesSelector:` `whichSelectorsAccess:` `whichSelectorsReferTo:` `whichSelectorsReferTo:special:byte:` `whichMethodsStoreInto:`
+- **enumerating**
+- **user interface**
+- **private**  
+`indexIfCompact`
