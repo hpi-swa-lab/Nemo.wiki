@@ -37,15 +37,23 @@ Domain
 ## MethodFinder 2.0 - Ideas
 
 **Smart equality check for expected output**
+* Current MethodFinder only finds methods with an explicit output
+* Checking for equality instead of comparing pointers would allow searches like:
+    `( MethodFinder new load: { {{1. 3. 8}}. {3. 4. 8}}) findMessage` (find `Collection>>min`)
 
 **Placeholders for expected output**
-
+* Current MethodFinder only finds methods with an explicit output
+* Placeholder results would allow searches like
+    - `MethodFinder new load: { {anRBBombController} RBMapController}` (find a method on `anRBBombController` returning **an instance** of `RBMapController`)
+    - 
 **Post-conditions as expected outcome**
+* Current MethodFinder only finds methods with an explicit output
+* Post-conditions would allow defining an objects state after the execution
 
 **Transitive Method Finding**
 * Examples:
-    - 'C:\test.txt' -> File (find: -> asURL -> asFile)
-    - 4, 2, 1 -> 7 (find: 4 * 2 - 1)
+    - `'C:\test.txt'` -> File (find: -> asURL -> asFile)
+    - 4, 2, 1 -> 7 (find: `4 * 2 - 1`)
 * Problems: complexity
     - only search transitively if direct search did not find anything
     - limit depth of recursion
@@ -61,3 +69,5 @@ Domain
 * How to fork? How to transfer object state into VM? (serialization?) -> see next idea
 
 **Debugging context as implicit input**
+* Current MethodFinder makes it hard to find methods only delivering the expected result in a certain system state (**but this is the most common situation** -> see project research)
+* Solution: Integrate method finding into the debugging tool by providing data like `self` or temporary variables as implicit inputs
