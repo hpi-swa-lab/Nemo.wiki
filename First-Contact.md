@@ -2,4 +2,4 @@
 * How to use the SelectionBrowser/the MethodFinder?
     * Unintuitive Syntax
     * Different Syntax
-* Limitation to the base classes was irritating
+* Limitation to the explicitly defiend classes was irritating (only Collection, String etc.)
