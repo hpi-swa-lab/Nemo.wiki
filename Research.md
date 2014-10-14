@@ -34,6 +34,28 @@ Domain
     - this method needs to call anRBMorph>>hitByExplosion
     - how do I find it? result is not the return value but rather something as "I want anRBMorph>>delete to be called"
 
+***
+
+### DiffMerge-Helper (SWT)
+Domain
+* 3-Way-Diff-UI replacing Monticello's Merge-Dialog
+* Lagacy-System: Monticello, Diff3
+
+**(+)** Positive Examples
+* `0. true` -> `Number>>isZero`
+
+**(+ API-only)**
+* Searching last linebreak in a String
+
+**(-)**
+* `'abcdef'. 'd'. 4` -> not found, `indexOf:` not in whitelist AND `'1'` is not a character (solved by transitive approach: `'1' asCharacter`)
+* Transitive search while debugging: MCPatch
+
+### Thoughts
+First thought: In your own domain, you do not need MethodFinder, you know your code. -> wrong: Lagacy systems you get etc.
+
+***
+
 ## MethodFinder 2.0 - Ideas
 
 **Smart equality check for expected output**
@@ -71,3 +93,4 @@ Domain
 **Debugging context as implicit input**
 * Current MethodFinder makes it hard to find methods only delivering the expected result in a certain system state (**but this is the most common situation** -> see project research)
 * Solution: Integrate method finding into the debugging tool by providing data like `self` or temporary variables as implicit inputs
+
