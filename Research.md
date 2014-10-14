@@ -94,3 +94,5 @@ First thought: In your own domain, you do not need MethodFinder, you know your c
 * Current MethodFinder makes it hard to find methods only delivering the expected result in a certain system state (**but this is the most common situation** -> see project research)
 * Solution: Integrate method finding into the debugging tool by providing data like `self` or temporary variables as implicit inputs
 
+**Class/instance Method recommendation**
+* I have a class, don't know the class methods, so I have to browse the class. But I do not want to open MethodFinder-Dialog and so on, I want "Strg+Space" recommendation
