@@ -318,3 +318,239 @@
 `mergeSortFrom:to:by:` `sort` `sort:` `add:` `add:withOccurrences:`
 - **private**  
 `setDictionary`
+
+## Set
+- **in class**  
+`sizeFor:`
+- **testing** 
+- **adding** 
+- **removing** 
+- **enumerating**
+- **private**  
+`array` `scanFor:`
+- **accessing**  
+`someElement`
+
+## Dictionary, IdentityDictionary, IdentitySet
+- **accessing**  
+`associationAt:` `associationAt:ifAbsent:` `at:ifPresent:` `keyAtIdentityValue:` `keyAtIdentityValue:ifAbsent:` `keyAtValue:` `keyAtValue:ifAbsent:` `keys`
+- **testing**  
+`includesKey:` `removeKey:` `removeKey:ifAbsent:`
+
+
+## LinkedList, Interval, MappedCollection
+- **in class**   
+`from:to:` `from:to:by:`
+- **accessing**  
+`contents`
+- **adding**  
+`addFirst:` `addLast:`
+
+## OrderedCollection, SortedCollection
+- **accessing**  
+`after:` `before:`
+- **copying**  
+`copyEmpty`
+- **adding**   
+`growSize`
+- **removing** 
+- **enumerating** 
+- **private** 
+- **accessing**  
+`sortBlock`
+- **adding**  
+`add:after:` `add:afterIndex:` `add:before:` `addAllFirst:` `addAllLast:` `addFirst:` `addLast:`
+- **removing**  
+`removeAt:` `removeFirst` `removeLast`
+- **accessing**  
+`sortBlock:`
+
+## Character
+- **in class, instance creation**  
+`allCharacters` `digitValue:` `new` `separators`
+- **accessing untypeable characters**  
+`backspace` `cr` `enter` `lf` `linefeed` `nbsp` `newPage` `space` `tab`
+- **constants**  
+`alphabet` `characterTable`
+- **accessing**  
+`asciiValue` `digitValue`
+- **comparing**
+- **testing**  
+`isAlphaNumeric` `isDigit` `isLetter` `isLowercase` `isSafeForHTTP` `isSeparator` `isSpecial` `isUppercase` `isVowel` `tokenish`
+- **copying**
+- **converting**  
+`asIRCLowercase` `asLowercase` `asUppercase`
+	
+
+## String
+- **in class, instance creation**  
+`crlf` `fromPacked:`
+- **primitives**  
+`findFirstInString:inSet:startingAt:` `indexOfAscii:inString:startingAt:`
+- **internet**  
+`valueOfHtmlEntity:`
+- **accessing**  
+`byteAt:` `endsWithDigit` `findAnySubStr:startingAt:` `findBetweenSubStrs:` `findDelimiters:startingAt:` `findString:startingAt:` `findString:startingAt:caseSensitive:` `findTokens:` `findTokens:includes:` `findTokens:keep:` `includesSubString:` `includesSubstring:caseSensitive:` `indexOf:startingAt:` `indexOfAnyOf:` `indexOfAnyOf:ifAbsent:` `indexOfAnyOf:startingAt:` `indexOfAnyOf:startingAt:ifAbsent:` `lineCorrespondingToIndex:` `lineCount` `lineNumber:` `skipAnySubStr:startingAt:` `skipDelimiters:startingAt:` `startsWithDigit`
+- **comparing**  
+`alike:` `beginsWith:` `caseSensitiveLessOrEqual:` `charactersExactlyMatching:` `compare:` `crc16` `endsWith:` `endsWithAnyOf:` `sameAs:` `startingAt:match:startingAt:`
+- **copying**  
+`copyReplaceTokens:with:` `padded:to:with:`
+- **converting**  
+`asByteArray` `asDate` `asDisplayText` `asFileName` `asHtml` `asLegalSelector` `asPacked` `asParagraph` `asText` `asTime` `asUnHtml` `asUrl` `asUrlRelativeTo:` `capitalized` `compressWithTable:` `contractTo:` `correctAgainst:` `encodeForHTTP` `initialIntegerOrNil` `keywords` `quoted` `sansPeriodSuffix` `splitInteger` `stemAndNumericSuffix` `substrings` `surroundedBySingleQuotes` `truncateWithElipsisTo:` `withBlanksTrimmed` `withFirstCharacterDownshifted` `withNoLineLongerThan:` `withSeparatorsCompacted` `withoutLeadingDigits` `withoutTrailingBlanks`
+- **displaying** 
+- **printing**
+- **system primitives**  
+`compare:with:collated:`
+- **Celeste**  
+`withCRs`
+- **internet**  
+`decodeMimeHeader` `decodeQuotedPrintable` `unescapePercents` `withInternetLineEndings` `withSqueakLineEndings` `withoutQuoting`
+- **testing**  
+`isAllSeparators` `lastSpacePosition`
+- **paragraph support**  
+`indentationIfBlank:`
+- **arithmetic**  
+`byteAt:put:` `translateToLowercase` `match:`
+
+## Symbol
+- **in class, private**  
+`hasInterned:ifTrue:`
+- **access**  
+`morePossibleSelectorsFor:` `possibleSelectorsFor:` `selectorsContaining:` `thatStarts:skipping:`
+- **accessing** 
+- **comparing** 
+- **copying** 
+- **converting** 
+- **printing** 
+- **testing**  
+`isInfix` `isKeyword` `isPvtSelector` `isUnary`
+
+## Array
+- **comparing** 
+- **converting**  
+`evalStrings`
+- **printing** 
+- **private**  
+`hasLiteralSuchThat:`
+
+## Array2D
+- **access**  
+`at:at:` `atCol:` `atCol:put:` `atRow:` `extent` `extent:fromArray:` `height` `width` `width:height:type:` `at:at:add:` `at:at:put:` `atRow:put:`
+
+## ByteArray
+- **accessing**  
+`doubleWordAt:` `wordAt:` ``
+- **platform independent access**  
+`longAt:bigEndian:` `shortAt:bigEndian:` `unsignedLongAt:bigEndian:` `unsignedShortAt:bigEndian:`
+- **converting**
+`doubleWordAt:put:` `wordAt:put:` `longAt:put:bigEndian:` `shortAt:put:bigEndian:` `unsignedLongAt:put:bigEndian:` `unsignedShortAt:put:bigEndian:`
+
+
+## IntegerArray, WordArray
+- **RunArray**
+- **in class, instance creation**  
+`runs:values:` `scanFrom:`
+- **accessing**  
+`runLengthAt:`
+- **adding** 
+- **copying**
+- **private**  
+`runs` `values` `coalesce` `addLast:times:` `repeatLast:ifEmpty:` `repeatLastIfEmpty:`
+		
+
+## Stream  
+*many operations change its state*  
+- **testing**  
+`atEnd`
+- **accessing**  
+`next:` `nextMatchAll:` `nextMatchFor:` `upToEnd` `next:put:` `nextPut:` `nextPutAll:`
+- **printing**  
+`print:` `printHtml:`
+	
+
+## PositionableStream
+- **accessing**  
+`contentsOfEntireFile` `originalContents` `peek` `peekFor:`
+- **testing**
+- **positioning**  
+`position` `nextDelimited:` `nextLine` `upTo:` `position:` `reset` `resetContents` `setToEnd` `skip:` `skipTo:` `upToAll:`  
+*Because it is so difficult to test the result of an operation on a Stream (you have to supply another Stream in the same state), we don't support Streams beyond the basics.  We want to find the messages that convert - Streams to other things.*
+
+## ReadWriteStream
+- **file status**  
+`closed`
+- **accessing**  
+`next:` `on:`
+
+## WriteStream
+- **in class, instance creation**  
+`on:from:to:` `with:` `with:from:to:		`
+- **positioning**  
+`resetToStart`
+- **character writing**  
+`crtab` `crtab:`
+
+## LookupKey, Association, Link
+- **accessing**  
+`key` `nextLink` `key:` `key:value:` `nextLink:`
+
+## Point
+- **in class, instance creation**  
+`r:degrees:` `x:y:`
+- **accessing**  
+`x` `y`
+- **comparing** 
+- **arithmetic** 
+- **truncation and round off**
+- **polar coordinates**  
+`degrees` `r` `theta`
+- **point functions**  
+`bearingToPoint:` `crossProduct:` `dist:` `dotProduct:` `eightNeighbors` `flipBy:centerAt:` `fourNeighbors` `grid:` `nearestPointAlongLineFrom:to:` `nearestPointOnLineFrom:to:` `normal` `normalized` `octantOf:` `onLineFrom:to:` `onLineFrom:to:within:` `quadrantOf:` `rotateBy:centerAt:` `transposed` `unitVector`
+- **converting**  
+`asFloatPoint` `asIntegerPoint` `corner:` `extent:` `rect:`
+- **transforming**  
+`adhereTo:` `rotateBy:about:` `scaleBy:` `scaleFrom:to:` `translateBy:`
+- **copying**
+- **interpolating**  
+`interpolateTo:at:`
+
+## Rectangle
+- **in class, instance creation**  
+`center:extent:` `encompassing:` `left:right:top:bottom:` `merging:` `origin:corner:` `origin:extent:`
+- **accessing**  
+`area` `bottom` `bottomCenter` `bottomLeft` `bottomRight` `boundingBox` `center` `corner` `corners` `innerCorners` `left` `leftCenter` `origin` `right` `rightCenter` `top` `topCenter` `topLeft` `topRight`
+- **comparing**
+- **rectangle functions**  
+`adjustTo:along:` `amountToTranslateWithin:` `areasOutside:` `bordersOn:along:` `encompass:` `expandBy:` `extendBy:` `forPoint:closestSideDistLen:` `insetBy:` `insetOriginBy:cornerBy:` `intersect:` `merge:` `pointNearestTo:` `quickMerge:` `rectanglesAt:height:` `sideNearestTo:` `translatedToBeWithin:` `withBottom:` `withHeight:` `withLeft:` `withRight:` `withSide:setTo:` `withTop:` `withWidth:`
+- **testing**  
+`containsPoint:` `containsRect:` `hasPositiveExtent` `intersects:` `isTall` `isWide`
+- **truncation and round off**
+- **transforming**  
+`align:with:` `centeredBeneath:` `newRectFrom:` `squishedWithin:`
+- **copying**
+
+## Color
+- **in class, instance creation**  
+`colorFrom:` `colorFromPixelValue:depth:` `fromRgbTriplet:` `gray:` `h:s:v:` `r:g:b:` `r:g:b:alpha:` `r:g:b:range:`
+- **named colors**  
+`black` `blue` `brown` `cyan` `darkGray` `gray` `green` `lightBlue` `lightBrown` `lightCyan` `lightGray` `lightGreen` `lightMagenta` `lightOrange` `lightRed` `lightYellow` `magenta` `orange` `red` `transparent` `veryDarkGray` `veryLightGray` `veryVeryDarkGray` `veryVeryLightGray` `white` `yellow`
+- **other**  
+`colorNames` `indexedColors` `pixelScreenForDepth:` `quickHighLight:`
+- **access**  
+`alpha` `blue` `brightness` `green` `hue` `luminance` `red` `saturation`
+- **equality**
+- **queries**  
+`isBitmapFill` `isBlack` `isGray` `isSolidFill` `isTranslucent` `isTranslucentColor`
+- **transformations**  
+`alpha:` `dansDarker` `darker` `lighter` `mixed:with:` `muchLighter` `slightlyDarker` `slightlyLighter` `veryMuchLighter` `alphaMixed:with:`
+- **groups of shades**  
+`darkShades:` `lightShades:` `mix:shades:` `wheel:`
+- **printing**  
+`shortPrintString`
+- **other**  
+`colorForInsets` `rgbTriplet`
+- **conversions**  
+`asB3DColor` `asColor` `balancedPatternForDepth:` `bitPatternForDepth:` `closestPixelValue1` `closestPixelValue2` `closestPixelValue4` `closestPixelValue8` `dominantColor` `halfTonePattern1` `halfTonePattern2` `indexInMap:` `pixelValueForDepth:` `pixelWordFor:filledWith:` `pixelWordForDepth:` `scaledPixelValue32`
+- **private**  
+`privateAlpha` `privateBlue` `privateGreen` `privateRGB` `privateRed`
+- **copying**
