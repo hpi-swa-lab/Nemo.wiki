@@ -1,5 +1,5 @@
 ## Exploring MethodFinder
-* Which classes are considered and why these? [[See Here|Research---Method-Finder]]
+* [[Which classes are considered and why these?|Research---Method-Finder]]
 * Create list of all possible input formats including examples
 * Are there constraints (Array boundaries, CamelCase etc.)?
     * SelectorBrowser Limitations:
