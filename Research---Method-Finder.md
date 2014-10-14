@@ -1,6 +1,6 @@
 ## Overview
 
-- [Set](#Set)
+- [Set](#set)
 
 ## Object
 - **in class, instance creation**  
