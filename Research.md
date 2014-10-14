@@ -11,10 +11,10 @@
     * Create list of "nice2have" abilities of MethodFinder. What would be input/output?
 
 ### ReverseBomberman
-+ Positive Examples
+**+ Positive Examples**
 * 
 
-- Negative Exmaples
+**- Negative Exmaples**
 * 
 
 ## MethodFinder 2.0 - Ideas
