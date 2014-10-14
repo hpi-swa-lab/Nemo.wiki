@@ -1,3 +1,7 @@
+## Overview
+
+- [Set](#Set)
+
 ## Object
 - **in class, instance creation**  
 `categoryForUniclasses` `chooseUniqueClassName` `initialInstance` `isSystemDefined` `newFrom:` `officialClass` `readCarefullyFrom:`
