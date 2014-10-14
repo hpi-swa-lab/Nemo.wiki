@@ -44,8 +44,8 @@ Domain
 **Placeholders for expected output**
 * Current MethodFinder only finds methods with an explicit output
 * Placeholder results would allow searches like
-    - `MethodFinder new load: { {anRBBombController} RBMapController}` (find a method on `anRBBombController` returning **an instance** of `RBMapController`)
-    - 
+    `MethodFinder new load: { {anRBBombController} RBMapController}` (find a method on `anRBBombController` returning **an instance** of `RBMapController`)
+    
 **Post-conditions as expected outcome**
 * Current MethodFinder only finds methods with an explicit output
 * Post-conditions would allow defining an objects state after the execution
