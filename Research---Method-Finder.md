@@ -554,3 +554,9 @@
 - **private**  
 `privateAlpha` `privateBlue` `privateGreen` `privateRGB` `privateRed`
 - **copying**
+
+## Additional
+- **modify receiver**
+`atAll:put:` `atAll:putAll:` `atAllPut:` `atWrap:put:` `replaceAll:with:` `replaceFrom:to:with:` `removeFirst` `removeLast`
+- **others**
+`asWords` `threeDigitName`
