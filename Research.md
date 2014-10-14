@@ -11,8 +11,8 @@
     * Create list of "nice2have" abilities of MethodFinder. What would be input/output?
 
 ### ReverseBomberman
-+
--
+**+**
+**-**
 ## MethodFinder 2.0 - Ideas
 * Input-only - suggest results + preview results (If you are not sure about which kind of output should/will be generated (URL or String or File-Object or etc.)) 
 * Avoid white-listing. How do we spawn/fork a new VM to get a safe environment for example-driven execution without damaging the main VM by side-effects. (via OSProcess?!)
