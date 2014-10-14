@@ -11,8 +11,8 @@
     * Create list of "nice2have" abilities of MethodFinder. What would be input/output?
 
 ### ReverseBomberman
-#### Where MethodFinder was sufficient
-#### Where MethodFinder was insufficient
+##### Where MethodFinder was sufficient
+##### Where MethodFinder was insufficient
 
 ## MethodFinder 2.0 - Ideas
 * Input-only - suggest results + preview results (If you are not sure about which kind of output should/will be generated (URL or String or File-Object or etc.)) 
