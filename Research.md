@@ -35,7 +35,29 @@ Domain
     - how do I find it? result is not the return value but rather something as "I want anRBMorph>>delete to be called"
 
 ## MethodFinder 2.0 - Ideas
-* Input-only - suggest results + preview results (If you are not sure about which kind of output should/will be generated (URL or String or File-Object or etc.)) 
-* Avoid white-listing. How do we spawn/fork a new VM to get a safe environment for example-driven execution without damaging the main VM by side-effects. (via OSProcess?!)
-* Nested, indirect evaluation, "chaining" (input: (4 2 1) 7 -> e.g.: find "4 * 2 - 1". Link "C:\bla.txt" -> asURL -> asFile
-    * Idea: use chaining only if first direct run does not find a method
+
+**Smart equality check for expected output**
+
+**Placeholders for expected output**
+
+**Post-conditions as expected outcome**
+
+**Transitive Method Finding**
+* Examples:
+    - 'C:\test.txt' -> File (find: -> asURL -> asFile)
+    - 4, 2, 1 -> 7 (find: 4 * 2 - 1)
+* Problems: complexity
+    - only search transitively if direct search did not find anything
+    - limit depth of recursion
+
+**Detect input modification during execution**
+* Is it possible to detect instance variable modifications
+    -  during execution?
+    -  via prior static code analysis
+* Deep clone object before exection? (Performance?)
+
+**Fork VM for safe execution**
+* Renders the white-list unnecessary
+* How to fork? How to transfer object state into VM? (serialization?) -> see next idea
+
+**Debugging context as implicit input**
