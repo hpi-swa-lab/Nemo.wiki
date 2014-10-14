@@ -4,11 +4,17 @@ https://github.com/dalehenrich/metacello-work
 https://github.com/babelsberg/babelsberg-s
 
 ## OCompletion konfigurieren
-    ConfigurationOfOCompletion loadStable
+
+```Smalltalk
+ConfigurationOfOCompletion loadStable
+```
 
 ## Metacello-GIT
-    ((MCGitHubRepository location: 'github://timfel/metacello-git/repository')
-  highestNumberedVersionForPackageNamed: 'Metacello-Git') load.
+
+```Smalltalk
+((MCGitHubRepository location: 'github://timfel/metacello-git/repository')
+    highestNumberedVersionForPackageNamed: 'Metacello-Git') load.
+```
 
 [https://github.com/JumpIntoSqueak](https://github.com/JumpIntoSqueak)
 
@@ -19,7 +25,13 @@ https://github.com/babelsberg/babelsberg-s
         dann: OSProcess accessor restartChildWatcherProcess.
 
 ## OmniBrowser
-    (ConfigurationOfOmniBrowser project version: #stable) load
+
+```Smalltalk
+(ConfigurationOfOmniBrowser project version: #stable) load
+```
 
 ## OSProcess konfigurieren
-    ConfigurationOfOSProcess load	
+
+```Smalltalk
+ConfigurationOfOSProcess load
+```
