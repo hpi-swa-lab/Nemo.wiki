@@ -237,3 +237,84 @@
 `lastDigit` `replaceFrom:to:with:startingAt:`
 - **private**  
 - **benchmarks** 
+
+## SmallInteger, LargeNegativeInteger, LargePositiveInteger
+- **arithmetic** 
+- **bit manipulation**  
+`highBit`` `
+- **testing** 
+- **comparing** 
+- **copying** 
+- **converting** 
+- **printing** 
+- **system primitives**  
+`digitAt:` `digitLength`` `
+- **private**  
+`fromString:radix:` `digitAt:put:`
+
+## Float
+- **arithmetic**
+- **mathematical functions**  
+`reciprocalFloorLog:` `reciprocalLogBase2` `timesTwoPower:`
+- **comparing** 
+- **testing**
+- **truncation and round off**  
+`exponent` `fractionPart` `integerPart` `significand` `significandAsInteger`
+- **converting**  
+`asApproximateFraction` `asIEEE32BitWord` `asTrueFraction`
+- **copying**
+
+## Fraction, Random
+- **all**  
+`denominator` `numerator` `reduced` `next` `nextValue` `setNumerator:denominator:`
+
+## Collection
+- **accessing**  
+`anyOne`
+- **testing**  
+`includes:` `includesAllOf:` `includesAnyOf:` `includesSubstringAnywhere:` `isEmpty` `isSequenceable`occurrencesOf:
+- **enumerating**  
+`collect:` `collect:thenSelect:` `count:` `detect:` `detect:ifNone:` `detectMax:` `detectMin:` `detectSum:`inject:into:` `reject:` `select:` `select:thenCollect:` `intersection:`
+- **converting**  
+`asBag` `asCharacterSet` `asSet` `asSortedArray` `asSortedCollection` `asSortedCollection:`
+- **printing**
+- **private**  
+`maxSize`
+- **arithmetic**
+- **math functions**  
+`average` `max` `median` `min` `range` `sum`
+- **adding**  
+`add:` `addAll:` `addIfNotPresent:`
+- **removing**  
+`remove:` `remove:ifAbsent:` `removeAll:` `removeAllFoundIn:` `removeAllSuchThat:` `remove:ifAbsent:`
+
+## SequenceableCollection
+- **comparing**  
+`hasEqualElements:`
+- **accessing**  
+`allButFirst` `allButLast` `at:ifAbsent:` `atAll:` `atPin:` `atRandom:` `atWrap:` `fifth` `first` `fourth` `identityIndexOf:` `identityIndexOf:ifAbsent:` `indexOf:` `indexOf:ifAbsent:` `indexOf:startingAt:ifAbsent:` `indexOfSubCollection:startingAt:` `indexOfSubCollection:startingAt:ifAbsent:` `last` `second` `sixth` `third`
+- **removing**
+- **copying**  
+`,` `copyAfterLast:` `copyAt:put:` `copyFrom:to:` `copyReplaceAll:with:` `copyReplaceFrom:to:with:` `copyUpTo:` `copyUpToLast:` `copyWith:` `copyWithout:` `copyWithoutAll:` `forceTo:paddingWith:` `shuffled` `sortBy:`
+- **enumerating**  
+`collectWithIndex:` `findFirst:` `findLast:` `pairsCollect:` `with:collect:` `withIndexCollect:`polynomialEval:
+- **converting**  
+`asArray` `asDictionary` `asFloatArray` `asIntegerArray` `asStringWithCr` `asWordArray` `reversed`
+- **private**  
+`copyReplaceAll:with:asTokens:` `swap:with:`
+
+## ArrayedCollection, Bag
+- **private**  
+`defaultElement`
+- **sorting**  
+`isSorted`
+- **accessing**  
+`cumulativeCounts` `sortedCounts` `sortedElements` 
+- **testing** 
+- **adding**  
+`add:withOccurrences:`
+- **removing** 
+- **enumerating**  
+`mergeSortFrom:to:by:` `sort` `sort:` `add:` `add:withOccurrences:`
+- **private**  
+`setDictionary`
