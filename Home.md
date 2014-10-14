@@ -6,6 +6,6 @@
 - [[Internal Knowledge Base|Internal-Knowledge-Base]]
 - [[Organization]]
 
-**Documentation of meetings etc.**  
+**History of meetings etc.**  
 - [[Week 1 Kick-Off|Week-1-Kick-off]]
 - [[First Contact|First-Contact]]
