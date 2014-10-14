@@ -1,4 +1,7 @@
-## Overview
+## Class Overview
+
+**Remarks**  
+_This page was created from the `initialize`, `initialize2` and `initialize3` methods of the Method finder. These methods define a whitelist of functions that might be tested more or less safely since they have no sideffects or only affect the receiver. Since `initialize3` is empty, it is assumed to be the place to fill with own methods._
 
 - [Object](#object)
 - [Boolean True False UndefinedObject](#boolean-true-false-undefinedobject)
