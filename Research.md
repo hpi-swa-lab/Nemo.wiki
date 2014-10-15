@@ -86,7 +86,7 @@ First thought: In your own domain, you do not need MethodFinder, you know your c
 * Is it possible to detect instance variable modifications
     -  during execution?
     -  via prior static code analysis
-* Deep clone object before exection? (Performance?)
+* Deep clone object before execution? (Performance?)
 
 **Fork VM for safe execution**
 * Renders the white-list unnecessary
