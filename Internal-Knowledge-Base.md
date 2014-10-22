@@ -35,3 +35,11 @@ ConfigurationOfOCompletion loadStable
 ```Smalltalk
 ConfigurationOfOSProcess load
 ```
+
+## Vivide
+```Smalltalk
+Metacello new
+  baseline: 'Vivide';
+  repository: 'github://marceltaeumel/vivide/repository';
+  load.
+```
