@@ -9,6 +9,7 @@
 - [[Internal Knowledge Base|Internal-Knowledge-Base]]
 - [[Organization]]
 
-**History of meetings etc.**  
+**History of meetings etc.**
+- [[Week 2 Research|Week-2-Research]]
 - [[Week 1 Kick-Off|Week-1-Kick-off]]
 - [[First Contact|First-Contact]]
