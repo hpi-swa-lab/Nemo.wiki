@@ -2,6 +2,7 @@
 - [[Research]]
   - [[Method Finder|Research---Method-Finder]]
   - [[Forking|Research---Forking]]
+  - [[Static code analysis|Research---Static-code-analysis]]
 - [[Literature]]
 
 **Documentation for setup etc.**  
