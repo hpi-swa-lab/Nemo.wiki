@@ -98,3 +98,37 @@ First thought: In your own domain, you do not need MethodFinder, you know your c
 
 **Class/instance Method recommendation**
 * I have a class, don't know the class methods, so I have to browse the class. But I do not want to open MethodFinder-Dialog and so on, I want "Strg+Space" recommendation
+
+**Refactoring recommendations**
+
+Idee (1. code example is slow, but second one was intended):
+
+```Smalltalk
+methodDefinitions  := Dictionary new.
+
+Collection withAllSubclasses do: [ :eaClass |
+	eaClass methodDict keys do: [ :key |
+		methodDefinitions at: key put: (methodDefinitions at: key ifAbsentPut: 0) + 1
+	]
+].
+
+result := OrderedCollection new.
+methodDefinitions associationsDo: [ :ea |
+	result add:  {ea key. ea value}
+].
+result sort: [ :a :b | a second > b second ].
+```
+
+vs.
+
+```Smalltalk
+literals := Bag new.
+Morph withAllSubclassesDo: [ :eaClass |
+	eaClass methodDict valuesDo: [ :compiledMethod |
+		compiledMethod literalsDo: [ :literal | 
+			literals add: literal
+		]
+	]
+].
+literals sortedCount
+```
