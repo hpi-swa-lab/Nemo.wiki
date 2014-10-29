@@ -20,3 +20,38 @@ With inspection:
 ```Smalltalk
 (RemoteTask do: [2 + 2] whenComplete: [ :result | result inspect ]) inspect
 ```
+
+### Performance
+
+*Generally speaking, this stuff only reliably works on a Unix system (read: It does not work on Windows). Plus, on Unix systems, the VM will simply break after a certain count of parallel forks - which is not connected to any system limitations but rather something squeak internal...*
+
+```Smalltalk
+"Use the high level abstraction for remote stuff...:"
+100 timesRepeat: [
+	RemoteTask 
+		do: [MethodFinder methodFor: #( (4 3) 7  (0 5) 5  (5 5) 10)]
+		whenComplete: [ :result | Transcript show: result ]]
+
+"Use the lower level stuff (no serialization, almost all primitive calls):"
+100 timesRepeat: [
+	UnixProcess forkHeadlessSqueakAndDoThenQuit:
+		[OSProcess thisOSProcess stdOut 
+			nextPutAll: (MethodFinder methodFor: #( (4 3) 7  (0 5) 5  (5 5) 10));
+			nextPut: Character lf]]
+
+"Should still work without breaking the image:"
+MessageTally spyOn: [
+	5 timesRepeat: [
+		UnixProcess forkHeadlessSqueakAndDoThenQuit:
+			[OSProcess thisOSProcess stdOut 
+				nextPutAll: (MethodFinder methodFor: #( (4 3) 7  (0 5) 5  (5 5) 10));
+				nextPut: Character lf]]]
+
+"Should still work without breaking the image:"
+MessageTally spyOn: [
+	5 timesRepeat: [
+		RemoteTask 
+			do: [MethodFinder methodFor: #( (4 3) 7  (0 5) 5  (5 5) 10)]
+			whenComplete: [ :result | Transcript show: result ]]]
+""
+```
