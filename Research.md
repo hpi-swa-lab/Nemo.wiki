@@ -101,12 +101,12 @@ First thought: In your own domain, you do not need MethodFinder, you know your c
 
 **Refactoring recommendations**
 
-Idee (1. code example is slow, but second one was intended):
+1. code example was written, but is slow. Second one was intended and is faster. (Using Bag instead of Dictionary and Associations etc.)
 
 ```Smalltalk
 methodDefinitions  := Dictionary new.
 
-Collection withAllSubclasses do: [ :eaClass |
+Morph withAllSubclasses do: [ :eaClass |
 	eaClass methodDict keys do: [ :key |
 		methodDefinitions at: key put: (methodDefinitions at: key ifAbsentPut: 0) + 1
 	]
