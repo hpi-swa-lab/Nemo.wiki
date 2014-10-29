@@ -101,7 +101,7 @@ First thought: In your own domain, you do not need MethodFinder, you know your c
 
 **Refactoring recommendations**
 
-1. code example was written, but is slow. Second one was intended and is faster. (Using Bag instead of Dictionary and Associations etc.)
+First code example was written, but is slow. Second one was intended and is faster. (Using Bag instead of Dictionary and Associations etc.)
 
 ```Smalltalk
 methodDefinitions  := Dictionary new.
