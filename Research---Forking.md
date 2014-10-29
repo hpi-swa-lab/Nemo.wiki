@@ -53,5 +53,4 @@ MessageTally spyOn: [
 		RemoteTask 
 			do: [MethodFinder methodFor: #( (4 3) 7  (0 5) 5  (5 5) 10)]
 			whenComplete: [ :result | Transcript show: result ]]]
-""
 ```
