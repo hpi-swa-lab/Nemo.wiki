@@ -10,6 +10,7 @@
 - [[Organization]]
 
 **History of meetings etc.**
+- [[Week 4 Research and first presentation|Week-4-Research]]
 - [[Week 3 Research|Week-3-Research]]
 - [[Week 2 Research|Week-2-Research]]
 - [[Week 1 Kick-Off|Week-1-Kick-off]]
