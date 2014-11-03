@@ -63,12 +63,14 @@ MessageTally spyOn: [
 
 ### Simple custom implementation using Sight-Concurrent
 
+*This is probably not what we want - the given block probably gets executed in the current scope...*
+
 ```Smalltalk
 "The util class"
 ScUtil class
 	instanceVariableNames: ''
 
-"The util method"
+"The class-level util method"
 do: aGivenBlock whenComplete: aResultBlock
 	"The given block should have no parameters, 
 	the result block should take exactly one parameter."
