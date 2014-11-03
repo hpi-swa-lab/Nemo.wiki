@@ -60,3 +60,26 @@ MessageTally spyOn: [
 			do: [MethodFinder methodFor: #( (4 3) 7  (0 5) 5  (5 5) 10)]
 			whenComplete: [ :result | Transcript show: result ]]]
 ```
+
+### Simple custom implementation using Sight-Concurrent
+
+```Smalltalk
+"The util class"
+ScUtil class
+	instanceVariableNames: ''
+
+"The util method"
+do: aGivenBlock whenComplete: aResultBlock
+	"The given block should have no parameters, 
+	the result block should take exactly one parameter."
+
+	^aResultBlock cull: ((ScResponse basicNew contents: (aGivenBlock cull: nil)) contents)
+
+
+"In workspace do:"
+MessageTally spyAllOn: [
+	100 timesRepeat: [
+		ScUtil 
+			do: [ MethodFinder methodFor: #( (4 3) 7  (0 5) 5  (5 5) 10 ) ]
+			whenComplete: [ :result | Transcript show: result ]]]
+```
