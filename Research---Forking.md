@@ -24,7 +24,7 @@ With inspection:
 With crash in VM:
 
 ```Smalltalk
-(RemoteTask do: [nil become:  false] whenComplete: [ :result | result inspect ]) inspect
+(RemoteTask do: [nil become: false] whenComplete: [ :result | result inspect ]) inspect
 ```
 
 ### Performance
