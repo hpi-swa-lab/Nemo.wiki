@@ -21,6 +21,12 @@ With inspection:
 (RemoteTask do: [2 + 2] whenComplete: [ :result | result inspect ]) inspect
 ```
 
+With crash in VM:
+
+```Smalltalk
+(RemoteTask do: [nil become:  false] whenComplete: [ :result | result inspect ]) inspect
+```
+
 ### Performance
 
 *Generally speaking, this stuff only reliably works on a Unix system (read: It does not work on Windows). Plus, on Unix systems, the VM will simply break after a certain count of parallel forks - which is not connected to any system limitations but rather something squeak internal...*
