@@ -1,3 +1,5 @@
+*Generally: On windows, compile with Cygwin to have forking abilities ;)*
+
 ### In Package: OSProcess-Unix
 
 Output to console:
