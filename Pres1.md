@@ -1,14 +1,5 @@
-```Smalltalk
-UnixProcess forkHeadlessSqueakAndDoThenQuit:
-    [OSProcess thisOSProcess stdOut nextPutAll: 'hello world!'; nextPut: Character lf]
-```
+https://gist.github.com/ephe-meral/0cd16b903017eb89cc1d
 
-```Smalltalk
-RemoteTask do: [2 + 2] whenComplete: [ :result | Transcript show: result ]
-```
+https://gist.github.com/ephe-meral/e98d9c07b461b7e12bde
 
-```Smalltalk
-RemoteTask
-    do: [ MethodFinder methodFor: #( (4 3) 7  (0 5) 5  (5 5) 10 ) ]
-    whenComplete: [ :result | Transcript show: result ]]]
-```
+https://gist.github.com/ephe-meral/0e4a42a2fa01f6e1e3a2
