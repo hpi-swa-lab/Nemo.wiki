@@ -10,3 +10,5 @@
     - complicated source code management (where to find external libraries)
     - limited search abilities
     - tool enforcement
+
+[Whiteboard Braintsorming/POV photos](https://github.com/HPI-SWA-Lab/BP2014H1/wiki/Week-5-Research)
