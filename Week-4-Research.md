@@ -1,3 +1,6 @@
+### Presentation planning
+![](https://docs.google.com/uc?export=download&id=0B8pjqiBNg5DUa0twcGZCdW1obVE) 
+
 ### Feedback from presentation
 
 - Forking: 
