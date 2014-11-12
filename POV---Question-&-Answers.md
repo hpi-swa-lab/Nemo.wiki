@@ -1,4 +1,4 @@
-Martin, 20, SWT student, knows Squeak in its Syntax and already worked on a smaller project during his SWA course.
+**Martin, 20, SWT student, knows Squeak in its Syntax and already worked on a smaller project during his SWA course.**
 
 **NEEDS**  
 to find answers to his Smalltalk & Squeak related questions concerning APIs and best practices, while working on a more intensive Squeak application.
