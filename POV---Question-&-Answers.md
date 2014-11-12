@@ -6,5 +6,5 @@ to find answers to his Smalltalk & Squeak related questions concerning APIs and 
 **BECAUSE**  
 he cannot find reliable answers to his questions in the more commonly known knowledge bases (like Google, Stackoverflow etc.) and doesn't know about all the mailing lists and code repositories that are out there as well.
 
-**IT WOULD BE GAME-CHANGING IF**
+**IT WOULD BE GAME-CHANGING IF**  
 there would be a single, simple, fast and discoverable way to find answers to his questions, possibly automatically while coding.
