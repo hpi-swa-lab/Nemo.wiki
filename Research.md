@@ -132,3 +132,6 @@ Morph withAllSubclassesDo: [ :eaClass |
 ].
 literals sortedCount
 ```
+
+**Further examples**
+* aString raisedTo: aString -> find: aString asNumbere raisedTo: aString asNumber
