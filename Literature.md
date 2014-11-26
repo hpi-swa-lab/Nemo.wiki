@@ -11,3 +11,6 @@
 
 ### Vivide
 * [Interleaving of Modification and Use in Data-driven Tool Development](http://dl.acm.org/citation.cfm?id=2661136.2661150&coll=DL&dl=ACM&CFID=449227661&CFTOKEN=60552368)
+
+### Ted
+* [A Computational Model of Skill Acquisition](http://dspace.mit.edu/handle/1721.1/6894)
