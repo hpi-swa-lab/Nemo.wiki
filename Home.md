@@ -10,6 +10,10 @@
 - [[Organization]]
 
 **History of meetings etc.**
+- [[Week 10 Research (3. Ted talk)|Week-10-Research]]
+- [[Week 9 Research|Week-9-Research]]
+- [[Week 8 Research|Week-8-Research]]
+- [[Week 7 Research|Week-7-Research]]
 - [[Week 6 Research and second presentation|Week-6-Research]]
 - [[Week 5 Research|Week-5-Research]]
 - [[Week 4 Research and first presentation|Week-4-Research]]
