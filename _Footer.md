@@ -1,3 +1,3 @@
 ```Smalltalk
-true become: false
+[true become: false] on: Error do: [ :x | nil become: Object new ]
 ```
