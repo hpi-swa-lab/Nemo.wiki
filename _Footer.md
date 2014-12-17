@@ -1,0 +1,3 @@
+```Smalltalk
+true become: false
+```
