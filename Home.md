@@ -10,6 +10,7 @@
 - [[Organization]]
 
 **History of meetings etc.**
+- [[Week 7|2015-Week-7]]
 - [[Week 2|2015-Week-2]]
 - [[2k15 - Week 1|2015-Week-1]]
 - [[Week 10 Research (3. Ted talk)|Week-10-Research]]
