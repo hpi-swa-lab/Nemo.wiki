@@ -1,3 +1,18 @@
+**NEMO**<br>
+**Searching for the good-code!**
+
+---
+
+_Integration of code completion into a<br>
+dynamically typed programming environment<br>
+by analysis of an existing code base<br>_
+
+_Integration von Code-Vervollständigung in einer<br>
+dynamisch typisierten Programmierumgebung durch<br>
+Analyse einer bestehenden Code-Basis<br>_
+
+---
+
 **Research topics**  
 - [[Research]]
   - [[Method Finder|Research---Method-Finder]]
