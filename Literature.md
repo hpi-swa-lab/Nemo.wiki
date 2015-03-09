@@ -17,3 +17,6 @@
 
 ### Autocomplete
 * [fnext-for-darpa-autocomplete-for-programmers](https://owa-2012.hpi.uni-potsdam.de/owa/redir.aspx?SURL=v5lELhx-KIY_qeHkOYTuT_kmanNc0bky1SUV_zSOEk_rnXAjER_SCGgAdAB0AHAAOgAvAC8AbgBlAHcAcwAuAHIAaQBjAGUALgBlAGQAdQAvADIAMAAxADQALwAxADEALwAwADUALwBuAGUAeAB0AC0AZgBvAHIALQBkAGEAcgBwAGEALQBhAHUAdABvAGMAbwBtAHAAbABlAHQAZQAtAGYAbwByAC0AcAByAG8AZwByAGEAbQBtAGUAcgBzAC0AMgAvAA..&URL=http%3a%2f%2fnews.rice.edu%2f2014%2f11%2f05%2fnext-for-darpa-autocomplete-for-programmers-2%2f)
+
+### eclipse
+* [Code recommenders](http://eclipse.org/recommenders/manual/)
