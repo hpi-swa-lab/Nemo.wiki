@@ -21,6 +21,6 @@
 ### eclipse
 * [Code recommenders](http://eclipse.org/recommenders/manual/)
 
-### [ctl] flow
+### [ctrl] flow
 * [Learning from examples to improve code completion systems](http://dl.acm.org/citation.cfm?id=1595728)
 * [[ctrl] flow](http://www.codetrails.com/ctrlflow)
