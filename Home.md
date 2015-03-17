@@ -25,6 +25,7 @@ Analyse einer bestehenden Code-Basis<br>_
 - [[Organization]]
 
 **History of meetings etc.**
+- [[Week 12|2015-Week-12]]
 - [[Week 7|2015-Week-7]]
 - [[Week 2|2015-Week-2]]
 - [[2k15 - Week 1|2015-Week-1]]
