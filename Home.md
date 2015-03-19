@@ -1,5 +1,5 @@
 **NEMO**<br>
-**Searching for the good code!**
+**S**earching **f**or **t**he **g**ood **c**ode!
 
 ---
 
