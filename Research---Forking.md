@@ -11,6 +11,11 @@ UnixProcess forkHeadlessSqueakAndDoThenQuit:
 
 ### In Package: CommandShell-Piping
 
+Installation (via Metacello):
+
+```Smalltalk
+ConfigurationOfCommandShell load
+```
 Simple:
 
 ```Smalltalk
