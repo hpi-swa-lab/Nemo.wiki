@@ -5,6 +5,7 @@
 * [Understanding source code evolution using abstract syntax tree matching](http://dl.acm.org/citation.cfm?id=1083143)
 * [Approximate Structural Context Matching: An Approach to Recommend Relevant Examples](http://dl.acm.org/citation.cfm?id=1248784&CFID=452024653&CFTOKEN=73238938)
 * [Using an information retrieval system to retrieve source code samples](http://dl.acm.org/citation.cfm?id=1134448&CFID=452024653&CFTOKEN=73238938)
+* [Fast type reconstruction for dynamically typed programming languages](http://dl.acm.org/citation.cfm?id=1640145&CFID=515216012&CFTOKEN=60226223)
 
 ### Dynamic Code Analysis
 * [Applying Data-driven Tool Development to Context-oriented Languages](http://hirschfeld.org/writings/media/TaeumelFelgentreffHirschfeld_2014_ApplyingDataDrivenToolDevelopmentToContextOrientedLanguages_AcmDL.pdf) (ContextS2 explained in appendix)
